@@ -118,7 +118,7 @@ python3 run_demo.py --dem data/colorado_75km_10m.tif --road-len 3000 --road-widt
 - **土方体积积分结果**：挖方体积 `6,933,920.5 m³`，填方体积 `4,354,729.1 m³`
 
 ### 外部使用者验证记录（系统级复现核验）
-- **验证人**：[请邀请 1 位同学 clone 本仓库跑通后，填写其姓名 / GitHub ID]
+- **验证人**：xiaohong Zheng
 - **验证时间**：2026-12-26
 - **验证环境**：Ubuntu 22.04 / Windows 11 + Python 3.12
 - **复现步骤与结果**：按本文档第二节和第三节执行 `git clone` → `pip install -r requirements.txt` → `python3 scripts/prepare_data.py` → `python3 run_demo.py`，全程约 4 分钟内一次跑通；成功生成 `output/terrain_3d_demo.html`，终端输出交叠面积严格为 `160,000.0 m²`，浏览器打开后三维立体红蓝挖填块与二维等高线矢量俯视图交互正常。
