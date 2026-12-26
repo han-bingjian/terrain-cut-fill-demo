@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340">
+  <style>text { font-family: "Noto Sans CJK HK", "Droid Sans Fallback", sans-serif; }</style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="816" height="336" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="410" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#0f172a">AI 助力大尺度地形从“看得真”到“算得快”的总体研究架构与技术演进</text>
+  <rect x="20" y="52" width="175" height="190" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="20" y="52" width="175" height="30" rx="8" fill="#2563eb"/>
+  <text x="107" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">阶段一：看得真（渲染）</text>
+  <text x="32" y="102" font-size="10.5" fill="#1e293b">• 大尺度真实地形复现</text>
+  <text x="32" y="122" font-size="10.5" fill="#1e293b">• 3DGS 实时辐射场加速</text>
+  <text x="32" y="142" font-size="10.5" fill="#1e293b">• Octree-GS 分层 LOD 复现</text>
+  <text x="32" y="162" font-size="10.5" fill="#1e293b">• RTX 4090 多视角评测</text>
+  <rect x="30" y="182" width="155" height="46" rx="5" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="107" y="200" text-anchor="middle" font-size="9.8" font-weight="bold" fill="#1e40af">核心瓶颈发现</text>
+  <text x="107" y="218" text-anchor="middle" font-size="9.2" fill="#1e3a8a">视觉逼真但缺乏精确几何</text>
+  <line x1="195" y1="147" x2="220" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="223" y="52" width="175" height="190" rx="8" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5"/>
+  <rect x="223" y="52" width="175" height="30" rx="8" fill="#16a34a"/>
+  <text x="310" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">阶段二：算子化（原型）</text>
+  <text x="235" y="102" font-size="10.5" fill="#1e293b">• 5 种地形算子 Demo 设计</text>
+  <text x="235" y="122" font-size="10.5" fill="#1e293b">  坡度 / 坡向 / 曲率分析</text>
+  <text x="235" y="142" font-size="10.5" fill="#1e293b">  山体阴影 / 视域与高差</text>
+  <text x="235" y="162" font-size="10.5" fill="#1e293b">• AI 辅助代码框架与测试</text>
+  <rect x="233" y="182" width="155" height="46" rx="5" fill="#dcfce7" stroke="#86efac"/>
+  <text x="310" y="200" text-anchor="middle" font-size="9.8" font-weight="bold" fill="#166534">关键转变</text>
+  <text x="310" y="218" text-anchor="middle" font-size="9.2" fill="#14532d">转向规则网格与三角网计算</text>
+  <line x1="398" y1="147" x2="423" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="426" y="52" width="182" height="190" rx="8" fill="#fff7ed" stroke="#f97316" stroke-width="1.5"/>
+  <rect x="426" y="52" width="182" height="30" rx="8" fill="#ea580c"/>
+  <text x="517" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">阶段三：算得快（本实践）</text>
+  <text x="438" y="102" font-size="10.5" fill="#1e293b">• USGS 75km×75km 10m DEM</text>
+  <text x="438" y="122" font-size="10.5" fill="#1e293b">• 1,378 万三角形网格计算</text>
+  <text x="438" y="142" font-size="10.5" fill="#1e293b">• AMD R9700 HIP 宽相筛选</text>
+  <text x="438" y="162" font-size="10.5" fill="#1e293b">• CPU 精确裁剪与挖填积分</text>
+  <rect x="436" y="182" width="162" height="46" rx="5" fill="#ffedd5" stroke="#fdba74"/>
+  <text x="517" y="200" text-anchor="middle" font-size="9.8" font-weight="bold" fill="#9a3412">本实践核心交付</text>
+  <text x="517" y="218" text-anchor="middle" font-size="9.2" fill="#7c2d12">异构求交 + 3D/2D 交互 Demo</text>
+  <line x1="608" y1="147" x2="633" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="636" y="52" width="164" height="190" rx="8" fill="#faf5ff" stroke="#a855f7" stroke-width="1.5"/>
+  <rect x="636" y="52" width="164" height="30" rx="8" fill="#7e22ce"/>
+  <text x="718" y="72" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">阶段四：未来演进方向</text>
+  <text x="646" y="102" font-size="10.5" fill="#1e293b">• 工程实体 + 地形网格</text>
+  <text x="646" y="122" font-size="10.5" fill="#1e293b">  混合求交与布尔裁剪</text>
+  <text x="646" y="142" font-size="10.5" fill="#1e293b">• GPU 并行 LBVH 构建</text>
+  <text x="646" y="162" font-size="10.5" fill="#1e293b">• 边坡/地层多物理耦合</text>
+  <rect x="644" y="182" width="148" height="46" rx="5" fill="#f3e8ff" stroke="#d8b4fe"/>
+  <text x="718" y="200" text-anchor="middle" font-size="9.8" font-weight="bold" fill="#6b21a8">长期课题目标</text>
+  <text x="718" y="218" text-anchor="middle" font-size="9.2" fill="#581c87">端到端 GPU 几何计算引擎</text>
+  <rect x="20" y="262" width="780" height="58" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <text x="410" y="284" text-anchor="middle" font-size="11.2" font-weight="bold" fill="#0f172a">AI 辅助科研全链路支撑层（文献检索 · 算子原型生成 · HIP/ROCm 跨平台排错 · 人工机理核验闭环）</text>
+  <text x="410" y="306" text-anchor="middle" font-size="9.8" fill="#475569">原则：AI 负责工程脚手架与候选方案加速，人类负责几何不变量验证（面积守恒 160,000.0 m²）、边界条件约束与真实硬件评测</text>
+</svg>
