@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.so
+*.zip
+data/usgs_10m_raw.tif
+data/colorado_75km_10m.tif
+.ipynb_checkpoints/
